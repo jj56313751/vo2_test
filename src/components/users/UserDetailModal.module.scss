@@ -1,0 +1,43 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 28rpx;
+}
+
+.profile {
+  display: flex;
+  justify-content: center;
+}
+
+.detailList {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding: 20rpx 0;
+  border-bottom: 2rpx solid var(--color-border);
+}
+
+.label {
+  color: var(--color-text-secondary);
+  font-size: 24rpx;
+}
+
+.value {
+  overflow-wrap: anywhere;
+  font-size: 28rpx;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  gap: 20rpx;
+}
+
+.actions > * {
+  flex: 1;
+}

@@ -1,0 +1,28 @@
+.search {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  height: 88rpx;
+  padding: 0 24rpx;
+  border: 2rpx solid var(--color-border);
+  border-radius: 20rpx;
+  background: var(--color-surface);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  color: var(--color-text);
+  font-size: 28rpx;
+}
+
+.placeholder {
+  color: var(--color-text-secondary);
+}
+
+.clear {
+  flex-shrink: 0;
+  color: var(--color-primary);
+  font-size: 26rpx;
+}

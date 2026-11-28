@@ -1,0 +1,53 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88rpx;
+  margin: 0;
+  padding: 0 32rpx;
+  border: 2rpx solid transparent;
+  border-radius: 16rpx;
+  font-size: 30rpx;
+  font-weight: 500;
+  line-height: 1.4;
+
+  &::after {
+    border: 0;
+  }
+
+  &[disabled] {
+    opacity: 0.5;
+  }
+}
+
+.normal {
+  width: 100%;
+}
+
+.small {
+  width: auto;
+  min-height: 68rpx;
+  padding: 0 24rpx;
+  font-size: 26rpx;
+}
+
+.primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.secondary {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.danger {
+  background: var(--color-danger);
+  color: var(--color-on-danger);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--color-primary);
+}

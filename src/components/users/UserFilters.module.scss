@@ -1,0 +1,26 @@
+.filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16rpx;
+}
+
+.filter {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  min-height: 88rpx;
+  padding: 16rpx 20rpx;
+  border: 2rpx solid var(--color-border);
+  border-radius: 16rpx;
+  background: var(--color-surface);
+}
+
+.filterLabel {
+  color: var(--color-text-secondary);
+  font-size: 22rpx;
+}
+
+.filterValue {
+  color: var(--color-text);
+  font-size: 26rpx;
+}

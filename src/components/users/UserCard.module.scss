@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.nameGroup {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10rpx;
+  min-width: 0;
+}
+
+.name {
+  overflow: hidden;
+  font-size: 34rpx;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.gender,
+.contactRow {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  min-width: 0;
+}
+
+.icon {
+  display: block;
+  flex-shrink: 0;
+  width: 30rpx;
+  height: 30rpx;
+}
+
+.genderText {
+  color: var(--color-text-secondary);
+  font-size: 25rpx;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+  margin-top: 26rpx;
+  padding-top: 24rpx;
+  border-top: 2rpx solid var(--color-border);
+}
+
+.birthday,
+.contactText {
+  overflow-wrap: anywhere;
+  color: var(--color-text);
+  font-size: 27rpx;
+  line-height: 1.5;
+}

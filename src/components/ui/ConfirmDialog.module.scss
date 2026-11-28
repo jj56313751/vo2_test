@@ -1,0 +1,16 @@
+.description {
+  display: block;
+  color: var(--color-text-secondary);
+  font-size: 28rpx;
+  line-height: 1.7;
+}
+
+.actions {
+  display: flex;
+  gap: 20rpx;
+  margin-top: 36rpx;
+}
+
+.actions > * {
+  flex: 1;
+}

@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 88rpx;
+  padding: 16rpx 0 8rpx;
+}
+
+.text {
+  color: var(--color-text-secondary);
+  font-size: 24rpx;
+}
+
+.retry {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 24rpx;
+  text-align: center;
+}

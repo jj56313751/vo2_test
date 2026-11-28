@@ -1,0 +1,33 @@
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12rpx;
+  padding: 48rpx 28rpx;
+  border: 2rpx solid var(--color-danger);
+  border-radius: 20rpx;
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.compact {
+  align-items: flex-start;
+  padding: 24rpx;
+  text-align: left;
+}
+
+.title {
+  color: var(--color-danger);
+  font-size: 28rpx;
+  font-weight: 600;
+}
+
+.message {
+  color: var(--color-text-secondary);
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.action {
+  margin-top: 12rpx;
+}
