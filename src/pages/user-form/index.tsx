@@ -59,7 +59,7 @@ export default function UserFormPage() {
   }
 
   return (
-    <View className={`app-theme ${styles.page}`} data-theme={theme}>
+    <View className={`app-theme ${theme === 'dark' ? 'app-theme--dark' : ''} ${styles.page}`}>
       <View className={styles.heading}>
         <Text className={styles.title}>{isEdit ? '编辑用户' : '新增用户'}</Text>
         <Text className={styles.description}>

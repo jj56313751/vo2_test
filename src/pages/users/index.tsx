@@ -88,7 +88,7 @@ export default function UsersPage() {
   }
 
   return (
-    <View className={`app-theme ${styles.page}`} data-theme={theme}>
+    <View className={`app-theme ${theme === 'dark' ? 'app-theme--dark' : ''} ${styles.page}`}>
       <View className={styles.header}>
         <View className={styles.heading}>
           <Text className={styles.title}>用户管理</Text>

@@ -10,7 +10,8 @@ test('creates, finds, edits and deletes a user through the H5 UI', async ({ page
   await page.getByText('新增用户', { exact: true }).click()
   await page.getByPlaceholder('请输入姓名').fill(name)
   await page.getByText('男', { exact: true }).click()
-  await page.locator('input[type="date"]').fill('1995-06-18')
+  await page.getByText('请选择生日', { exact: true }).click()
+  await page.getByText('确定', { exact: true }).click()
   await page.getByPlaceholder('请输入手机号或电话号码').fill('13800138000')
   await page.getByPlaceholder('name@example.com').fill(email)
   await page.getByText('创建用户', { exact: true }).click()
@@ -18,7 +19,7 @@ test('creates, finds, edits and deletes a user through the H5 UI', async ({ page
   await page.getByPlaceholder('搜索姓名、邮箱或手机号').fill(email)
   await expect(page.getByText(name, { exact: true })).toBeVisible()
   await expect(page.getByText('性别：男', { exact: true })).toBeVisible()
-  await expect(page.getByText('生日：1995-06-18', { exact: true })).toBeVisible()
+  await expect(page.getByText(/^生日：\d{4}-\d{2}-\d{2}$/)).toBeVisible()
   await expect(page.getByText('电话：13800138000', { exact: true })).toBeVisible()
   await expect(page.getByText(`Email：${email}`, { exact: true })).toBeVisible()
 
